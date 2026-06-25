@@ -1,0 +1,16 @@
+# 1. Ignore everything by default
+*
+
+# 2. Do not ignore folders, otherwise Git won't scan inside them
+!*/
+
+# 3. Do not ignore the .gitignore file itself
+!.gitignore
+
+# 4. Explicitly allow C++ source and header files
+!*.cpp
+!*.cc
+!*.cxx
+!*.h
+!*.hpp
+
