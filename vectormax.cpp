@@ -12,6 +12,6 @@ int main(){
         }
     }
     
-    cout << "Minimum: " << maxVal;
+    cout << "Maximum: " << maxVal;
     return 0;
 }
